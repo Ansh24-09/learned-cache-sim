@@ -1,0 +1,41 @@
+{
+  "train_rows": 4000000,
+  "trees": 60,
+  "leaves": 31,
+  "test": {
+    "zipf": {
+      "rmse_log2": 2.6136238990595766,
+      "rmse_const_baseline": 5.306095600128174,
+      "spearman_model": 0.8841723585076884,
+      "spearman_recency_only": 0.4271433162773733
+    },
+    "scan": {
+      "rmse_log2": 2.4824789150970274,
+      "rmse_const_baseline": 6.3881306648254395,
+      "spearman_model": 0.8878437186308411,
+      "spearman_recency_only": 0.4172954273297206
+    },
+    "shift": {
+      "rmse_log2": 2.8434691092557602,
+      "rmse_const_baseline": 5.334451198577881,
+      "spearman_model": 0.855918843282732,
+      "spearman_recency_only": 0.4298997780962295
+    },
+    "loop": {
+      "rmse_log2": 2.06980298434164,
+      "rmse_const_baseline": 3.2995057106018066,
+      "spearman_model": 0.7847271462839099,
+      "spearman_recency_only": -0.03648962721419543
+    }
+  },
+  "feature_gain_share": {
+    "log_age": 0.0021,
+    "log_gap1": 0.0063,
+    "log_gap2": 0.0037,
+    "log_gap3": 0.0032,
+    "log_count": 0.0061,
+    "edc_short": 0.4063,
+    "edc_long": 0.5716,
+    "overdue": 0.0006
+  }
+}

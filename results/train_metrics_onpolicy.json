@@ -1,0 +1,23 @@
+{
+  "train_rows": 2283318,
+  "trees": 60,
+  "leaves": 31,
+  "test": {
+    "test": {
+      "rmse_log2": 1.453889546677576,
+      "rmse_const_baseline": 2.0338268280029297,
+      "spearman_model": 0.7880040046231727,
+      "spearman_recency_only": -0.6197739544813619
+    }
+  },
+  "feature_gain_share": {
+    "log_age": 0.1612,
+    "log_gap1": 0.0272,
+    "log_gap2": 0.0144,
+    "log_gap3": 0.0148,
+    "log_count": 0.0227,
+    "edc_short": 0.1058,
+    "edc_long": 0.6473,
+    "overdue": 0.0065
+  }
+}
