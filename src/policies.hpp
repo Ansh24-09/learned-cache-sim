@@ -217,7 +217,7 @@ private:
 class WTinyLFU : public Policy {
 public:
     WTinyLFU(size_t cap, size_t n_obj)
-        : cap_(cap), l_(n_obj, 3), where_(n_obj, NONE) {
+        : l_(n_obj, 3), where_(n_obj, NONE) {
         win_cap_ = std::max<size_t>(1, cap / 100);
         main_cap_ = cap > win_cap_ ? cap - win_cap_ : 0;
         prot_cap_ = static_cast<size_t>(main_cap_ * 0.8);
@@ -305,7 +305,7 @@ private:
             additions_ = 0;
         }
     }
-    size_t cap_, win_cap_, main_cap_, prot_cap_, width_, sample_, additions_ = 0;
+    size_t win_cap_, main_cap_, prot_cap_, width_, sample_, additions_ = 0;
     Lists l_;
     std::vector<uint8_t> where_;
     std::vector<uint8_t> rows_[4];
